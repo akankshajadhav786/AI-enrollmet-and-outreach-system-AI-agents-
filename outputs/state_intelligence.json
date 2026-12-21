@@ -1,0 +1,55 @@
+{
+    "metadata": {
+        "agent_name": "State Intelligence Agent",
+        "version": "1.0",
+        "generated_on": "2026-09-27 19:41:13",
+        "model": "gemini-2.5-flash",
+        "total_states": 1
+    },
+    "reports": {
+        "Bihar": {
+            "status": "success",
+            "profile": {
+                "state": "Bihar",
+                "cluster": 3,
+                "persona": "High Priority Rural Youth",
+                "priority": "High",
+                "channels": [
+                    "SMS",
+                    "WhatsApp",
+                    "Community Champions",
+                    "Posters",
+                    "Village Awareness Drives"
+                ],
+                "literacy": 61.8,
+                "urban": 0.1129,
+                "density": 1102.0,
+                "youth": 24.22,
+                "pmkvy": 93.55,
+                "unemployment": 3.0
+            },
+            "analysis": {
+                "summary": "Bihar is a high-priority state characterized by a massive rural youth population and high population density. Despite lower literacy levels, the state exhibits an exceptional PMKVY success rate, indicating a strong appetite for vocational training and skill development among its 24.22% youth demographic.",
+                "strengths": [
+                    "Exceptional PMKVY certification rate of 93.55% indicating high vocational training uptake.",
+                    "Significant youth demographic comprising nearly a quarter of the total population.",
+                    "Low reported unemployment rate of 3.0% suggesting active engagement in informal or local sectors.",
+                    "High population density allowing for concentrated and cost-effective outreach programs."
+                ],
+                "challenges": [
+                    "Low literacy rate of 61.8% necessitates non-text-heavy communication strategies.",
+                    "Extremely low urbanization at 11.29% requires extensive rural infrastructure for program delivery.",
+                    "High population density places significant pressure on existing local resources and job markets.",
+                    "Potential digital divide in rural areas may limit the effectiveness of purely online engagement."
+                ],
+                "recommended_strategy": [
+                    "Deploy Community Champions to build trust and bridge the literacy gap through oral communication.",
+                    "Utilize SMS and WhatsApp for direct, low-bandwidth digital engagement with rural youth.",
+                    "Execute village-level awareness drives and physical poster campaigns to ensure maximum visibility in high-density areas.",
+                    "Align vocational training programs with local rural economies to capitalize on the high PMKVY success rate."
+                ],
+                "final_recommendation": "Prioritize a ground-up engagement model that leverages Bihar's high vocational training success. Focus on transitioning PMKVY-certified youth into formal industry roles through hyper-local community networks and offline-first communication channels to bypass literacy and urbanization barriers."
+            }
+        }
+    }
+}

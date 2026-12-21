@@ -1,0 +1,38 @@
+{
+    "generated_by": "CampaignStrategyAgent",
+    "model": "gemini-2.5-flash",
+    "state_count": 1,
+    "campaigns": {
+        "Bihar": {
+            "campaign_summary": "The 'Bihar Hunar-Se-Udyog' initiative is designed to capitalize on the state's exceptional 93.55% PMKVY certification rate by transitioning rural vocational trainees into formal industry roles. Recognizing the 61.8% literacy rate and 88.71% rural population, the campaign prioritizes high-touch, visual, and community-led engagement over text-heavy digital media.",
+            "campaign_objective": "To mobilize the 24.22% youth demographic by leveraging existing vocational success to drive registrations for IAC’s advanced industry-readiness and career placement programs.",
+            "target_persona": "High Priority Rural Youth (Cluster 3)",
+            "campaign_priority": "High",
+            "communication_channels": [
+                "SMS",
+                "WhatsApp",
+                "Community Champions",
+                "Posters",
+                "Village Awareness Drives"
+            ],
+            "campaign_duration": "14 Weeks",
+            "communication_frequency": "Bi-weekly community visits and daily visual WhatsApp updates",
+            "campaign_phases": {
+                "phase_1": "Ground Mobilization: Deployment of Community Champions in high-density rural blocks to identify PMKVY-certified youth and distribute visual posters.",
+                "phase_2": "Skill-to-Career Drives: Organizing Village Awareness Drives featuring audio-visual success stories to overcome literacy barriers and demonstrate program value.",
+                "phase_3": "Assisted Enrollment: Facilitating on-the-spot registrations through local champions to bridge the digital divide and ensure high participation."
+            },
+            "marketing_message": "Sarkari training se udyog tak ka safar—IAC ke saath judiye aur apne hunar ko naukri mein badaliye.",
+            "KPIs": [
+                "Number of PMKVY-certified youth registered through Community Champions",
+                "Attendance figures at Village Awareness Drives in high-density districts",
+                "Percentage of rural youth completing the IAC onboarding process"
+            ],
+            "expected_outcomes": [
+                "High conversion of vocational trainees into formal sector career programs",
+                "Overcoming the literacy barrier through non-text-heavy community engagement",
+                "Establishment of a scalable rural outreach model in high-density zones"
+            ]
+        }
+    }
+}

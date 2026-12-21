@@ -1,0 +1,30 @@
+{
+    "generated_by": "ContentGenerationAgent",
+    "model": "gemini-2.5-flash",
+    "language_note": "English only — regional language support planned for future version",
+    "state_count": 1,
+    "content": {
+        "Bihar": {
+            "language": "English",
+            "campaign_headline": "From Vocational Training to Professional Career Success",
+            "campaign_slogan": "Turn Your Local Skills into a High-Growth Industry Job",
+            "whatsapp_message": "Completed your vocational training? Now take the next step toward a professional career. Join IAC to bridge the gap between training and employment with our industry-readiness program. Secure your future and get placed in top companies today!",
+            "sms_message": "Finished vocational training? Join IAC to turn your skills into a professional career. Register now for advanced industry-readiness and placement programs in Bihar.",
+            "email": {
+                "subject": "Transform Your Vocational Training into a High-Growth Career",
+                "body": "You have already completed your vocational training, and now it is time to secure the job you deserve. IAC specializes in helping Bihar's youth transition from basic skills to industry-ready professionals. Our career placement programs are designed to connect you directly with top employers. Register today to start your journey from training to a stable career."
+            },
+            "poster_text": "Your Training + IAC = A Professional Career. Register Now for Industry-Ready Jobs!",
+            "social_media_caption": "Turn your government training into a dream career! 🚀 Join IAC’s industry-readiness program and get placed in top companies. Your journey to success starts here. 💼 #BiharYouth #CareerGrowth",
+            "community_announcement": "Greetings to everyone in the village! If you have finished your vocational training and are looking for a good job, IAC is here to help. We help you use your skills to get hired by big industries. Come join us and turn your hard work into a successful career.",
+            "cta": "Register for IAC Placement Now",
+            "hashtags": [
+                "#BiharYouth",
+                "#SkillToJob",
+                "#IACSuccess",
+                "#RuralCareers"
+            ],
+            "tone": "Empowering and career-focused"
+        }
+    }
+}

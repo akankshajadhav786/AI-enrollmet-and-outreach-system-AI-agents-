@@ -1,0 +1,10 @@
+# Runtime deps for agents/ (state_agent, campaign_agent, content_agent, enrollment_agent, analytics_agent) and app/
+pandas==3.0.6
+python-dotenv==1.2.3
+langchain-google-genai==4.4.0
+
+# Only needed to re-run the Notebooks/ (clustering + dataset prep), not for running the agents
+numpy==2.5.3
+scikit-learn
+joblib
+matplotlib

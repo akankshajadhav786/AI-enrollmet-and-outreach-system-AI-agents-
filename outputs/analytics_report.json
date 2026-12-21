@@ -1,0 +1,57 @@
+{
+    "generated_by": "AnalyticsAgent",
+    "generation_method": "rule-based (deterministic, no LLM calls)",
+    "generated_at": "2026-09-27T19:44:06",
+    "total_users": 1,
+    "overall_funnel": {
+        "REGISTERED": 0,
+        "DOCUMENTS_UPLOADED": 0,
+        "ORIENTATION_SCHEDULED": 0,
+        "ORIENTATION_COMPLETED": 0,
+        "ENROLLED": 1
+    },
+    "funnel_by_state": {
+        "Bihar": {
+            "REGISTERED": 0,
+            "DOCUMENTS_UPLOADED": 0,
+            "ORIENTATION_SCHEDULED": 0,
+            "ORIENTATION_COMPLETED": 0,
+            "ENROLLED": 1
+        }
+    },
+    "funnel_by_cluster": {
+        "3": {
+            "REGISTERED": 0,
+            "DOCUMENTS_UPLOADED": 0,
+            "ORIENTATION_SCHEDULED": 0,
+            "ORIENTATION_COMPLETED": 0,
+            "ENROLLED": 1
+        }
+    },
+    "conversion_rates_by_state": {
+        "Bihar": {
+            "total_registered": 1,
+            "enrolled": 1,
+            "conversion_rate_pct": 100.0
+        }
+    },
+    "dropout_risk_by_state": {
+        "Bihar": {
+            "active_users": 1,
+            "stuck_users": 0,
+            "dropout_risk_pct": 0.0
+        }
+    },
+    "stuck_users_detail": [],
+    "faq_analytics": {
+        "total_faq_questions": 1,
+        "matched": 1,
+        "unmatched": 0,
+        "match_rate_pct": 100.0
+    },
+    "reminder_stats": {
+        "total_reminders_sent": 0,
+        "reminders_by_stage": {}
+    },
+    "strategy_flags": []
+}
