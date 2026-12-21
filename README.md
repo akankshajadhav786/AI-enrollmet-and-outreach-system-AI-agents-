@@ -14,10 +14,7 @@ An end-to-end **hybrid multi-agent AI system** that transforms state-level socio
 
 ## 🎥 Project Demo Video
 
-> **[▶️ Watch the Full Demo Walkthrough](https://YOUR-VIDEO-LINK-HERE)** *(Replace with your YouTube / Loom / Google Drive link)*
->
-> *Recommended 2–3 minute walkthrough: problem overview → architecture → live pipeline run for a state → generated campaign & content pack → enrollment funnel & analytics output.*
-
+> **[▶️ Watch the Full Demo Walkthrough](https://drive.google.com/file/d/13ckgCPrbxGuxs9OO2bAcJGGQByatZAqx/view?usp=share_link)** 
 ---
 
 ## Table of Contents
